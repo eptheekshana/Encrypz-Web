@@ -1021,6 +1021,13 @@ a {
   color: var(--text-muted);
   font-size: 0.875rem;
 }
+.footer-bottom a {
+  color: var(--primary);
+  font-weight: 500;
+}
+.footer-bottom a:hover {
+  text-decoration: underline;
+}
 
 /* Animations */
 .fade-in-up {
